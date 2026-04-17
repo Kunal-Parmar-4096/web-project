@@ -1,0 +1,222 @@
+This code for the 1st web page :
+
+<html>
+<head>
+<title>all-in-one.com</title>
+
+<style>
+body {
+   
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+ text-align: center;
+  font-size: 25px;
+ 
+}
+
+.form-container {
+    background: rgba(255,255,255,0.2);
+    padding: 50px;
+   border-radius: 1500px;
+    width: 350px;
+}
+
+
+button {
+    width: 65%;
+    padding: 10px;
+    background: black;
+     font-size: 25px;
+color: red;
+}
+
+button:hover {
+    background: blue;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="form-container">
+    <h2>Registration Form</h2>
+
+    <form onsubmit="submitForm(event)">
+        
+        <label>Full Name:</label><br>
+        <input type="text" placeholder="Enter your name" required><br><br>
+
+        <label>Age:</label><br>
+        <input type="number" placeholder="Enter your age" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" placeholder="Enter your email" required><br><br>
+
+        <label>Phone Number:</label><br>
+        <input type="tel" placeholder="Enter your phone number" required><br><br>
+
+        <label>Gender:</label><br>
+        <select required>
+            <option value=""  required>Select</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option> </select><br><br>
+
+        <label>Address:</label><br>
+        <input type="text" placeholder="Enter your address" required><br><br>
+
+        <label>Date of Birth:</label><br>
+        <input type="date"   required><br><br>
+
+        <button type="submit">submit</button>
+        <button type="reset"> reset</buttom>
+    </form>
+</div>
+<script>
+function submitForm(event) {
+   
+    alert("Form submitted!");
+    
+    window.open("file:///C:/Users/kunal/OneDrive/Desktop/2nd.html",);
+
+}
+</script>
+
+
+</body>
+</html>
+
+
+ 
+codes for 2nd page :
+
+<html>
+<head>
+<title>luffy.com</title>
+
+<style>
+body {
+  margin: 50;
+  
+  color: white;
+  line-height: 3S.6;
+ height: 150vh;
+  background-image: url('luf.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  margin-top: 30px;
+}
+
+/* Content section */
+.content {
+  background: rgba(255, 255, 255, 0.3);
+
+  padding: 40px;
+  margin: 50px auto;
+  border-radius: 20px;
+  width: 80%;
+  text-align: center;
+}
+
+/* Boxes container */
+.box-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  width: 80%;
+  margin: 40px auto;
+}
+
+/* Individual box */
+.box {
+color: white;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+/* Button */
+.box a {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: white;
+  color: black;
+  text-decoration: none;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Welcome to Our Website</h1>
+
+<div class="content">
+  <p>
+    Welcome to <b>Luffy.com</b> your ultimate hub for everything you love! 
+    Explore music, movies, anime, books, games, shopping guides, news, and education.
+  </p>
+</div>
+
+<div class="box-container">
+
+  <div class="box">
+    <h3>Gaming</h3>
+    <p>If you want to play games, here you can play them free.</p>
+    <a href="https://poki.com/">Click Here</a>
+  </div>
+
+  <div class="box">
+    <h3>Movies and Web Series</h3>
+    <p>If you want to watch movies and web series, click here.</p>
+    <a href="https://www.mxplayer.in/">Click Here</a>
+  </div>
+
+  <div class="box">
+    <h3>Songs and Videos</h3>
+    <p>If you want to watch videos and listen to music, click here.</p>
+    <a href="https://www.youtube.com/">Click Here</a>
+  </div>
+
+  <div class="box">
+    <h3>Anime</h3>
+    <a href="https://toonstream.dad/home/">Click Here</a>
+  </div>
+
+  <div class="box">
+    <h3>Books</h3>
+    <p>If you want to read something, click here.</p>
+    <a href="https://openlibrary.org/">Click Here</a>
+  </div>
+
+  <div class="box">
+    <h3>Shopping</h3>
+    <p>If you want to buy something, click here.</p>
+    <a href="https://www.amazon.in/">Click Here</a>
+  </div>
+
+</div>
+
+</body>
+</html>
